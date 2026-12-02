@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "My First Blog",
+    "description": "Welcome to my first blog. Here I share my thoughts and ideas.",
+    "category": "Lifestyle",
+    "image": "https://picsum.photos/id/1018/400/250"
+  },
+  {
+    "id": 2,
+    "title": "Technology Today",
+    "description": "Technology makes our daily life easier and smarter.",
+    "category": "Technology",
+    "image": "https://picsum.photos/id/180/400/250"
+  },
+  {
+    "id": 3,
+    "title": "Travel Memories",
+    "description": "Explore beautiful places and create wonderful memories.",
+    "category": "Travel",
+    "image": "https://picsum.photos/id/1015/400/250"
+  }
+]
